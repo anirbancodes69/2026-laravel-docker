@@ -1,0 +1,33 @@
+# Ignore node_modules
+node_modules
+npm-debug.log
+yarn-error.log
+
+# Ignore vendor (Composer will install inside container)
+vendor
+
+# Ignore Laravel caches / compiled files
+storage/logs
+storage/framework/cache
+storage/framework/views
+
+# Ignore environment & credentials
+.env
+.env.*
+!.env.example   # keep example env only
+
+# Ignore Mac OS junk
+.DS_Store
+
+# Ignore Git
+.git
+.gitignore
+
+# Ignore IDE/editor files
+.vscode
+.idea
+
+# Ignore Docker build cache artifacts
+*.pid
+*.seed
+*.log
